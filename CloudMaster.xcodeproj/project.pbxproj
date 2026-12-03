@@ -12,6 +12,15 @@
 		8D26A3202C0EE4A000E9B015 /* QuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D26A31F2C0EE4A000E9B015 /* QuestionView.swift */; };
 		8D26A3222C101C5000E9B015 /* BookmarksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D26A3212C101C5000E9B015 /* BookmarksView.swift */; };
 		8D3F7ABE2C202FD100D200CA /* AllCourses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D3F7ABD2C202FD100D200CA /* AllCourses.swift */; };
+		8D60A0022C19E10000ACC61C /* MainMenuNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0012C19E10000ACC61C /* MainMenuNavigation.swift */; };
+		8D60A0042C19E20000ACC61C /* DownloadProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0032C19E20000ACC61C /* DownloadProgress.swift */; };
+		8D60A0202C19E30000ACC61C /* BrandFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0182C19E30000ACC61C /* BrandFont.swift */; };
+		8D60A0212C19E30000ACC61C /* BrandTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0192C19E30000ACC61C /* BrandTypography.swift */; };
+		8D60A0222C19E30000ACC61C /* Philosopher-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */; };
+		8D60A0232C19E30000ACC61C /* Philosopher-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */; };
+		8D60A0242C19E30000ACC61C /* Lora-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */; };
+		8D60A0252C19E30000ACC61C /* OFL-Philosopher.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */; };
+		8D60A0262C19E30000ACC61C /* OFL-Lora.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0152C19E30000ACC61C /* OFL-Lora.txt */; };
 		8D8D8A862C05A23600ACC61C /* CloudMasterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8A852C05A23600ACC61C /* CloudMasterTests.swift */; };
 		8D8D8A902C05A23600ACC61C /* CloudMasterUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8A8F2C05A23600ACC61C /* CloudMasterUITests.swift */; };
 		8D8D8A922C05A23600ACC61C /* CloudMasterUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8A912C05A23600ACC61C /* CloudMasterUITestsLaunchTests.swift */; };
@@ -34,16 +43,7 @@
 		8D8D8AE02C05A27800ACC61C /* CloudMaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8AC52C05A27800ACC61C /* CloudMaster.swift */; };
 		8D8D8AE12C05A27800ACC61C /* Courses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8AC62C05A27800ACC61C /* Courses.swift */; };
 		8D8D8AE22C05A27800ACC61C /* DownloadUtility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8AC82C05A27800ACC61C /* DownloadUtility.swift */; };
-		8D60A0042C19E20000ACC61C /* DownloadProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0032C19E20000ACC61C /* DownloadProgress.swift */; };
 		8D8D8AE32C05A27800ACC61C /* FavoriteStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8AC92C05A27800ACC61C /* FavoriteStorage.swift */; };
-		8D60A0022C19E10000ACC61C /* MainMenuNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0012C19E10000ACC61C /* MainMenuNavigation.swift */; };
-		8D60A0202C19E30000ACC61C /* BrandFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0182C19E30000ACC61C /* BrandFont.swift */; };
-		8D60A0212C19E30000ACC61C /* BrandTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D60A0192C19E30000ACC61C /* BrandTypography.swift */; };
-		8D60A0222C19E30000ACC61C /* Philosopher-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */; };
-		8D60A0232C19E30000ACC61C /* Philosopher-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */; };
-		8D60A0242C19E30000ACC61C /* Lora-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */; };
-		8D60A0252C19E30000ACC61C /* OFL-Philosopher.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */; };
-		8D60A0262C19E30000ACC61C /* OFL-Lora.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D60A0152C19E30000ACC61C /* OFL-Lora.txt */; };
 		8D8D8AE42C05A27800ACC61C /* QuestionLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D8D8ACA2C05A27800ACC61C /* QuestionLoader.swift */; };
 		8D8D8AE52C05A27800ACC61C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8D8D8ACC2C05A27800ACC61C /* Preview Assets.xcassets */; };
 		8D8D8AE72C05A2FD00ACC61C /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 8D8D8AE62C05A2FD00ACC61C /* LICENSE */; };
@@ -80,6 +80,15 @@
 		8D26A31F2C0EE4A000E9B015 /* QuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionView.swift; sourceTree = "<group>"; };
 		8D26A3212C101C5000E9B015 /* BookmarksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarksView.swift; sourceTree = "<group>"; };
 		8D3F7ABD2C202FD100D200CA /* AllCourses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllCourses.swift; sourceTree = "<group>"; };
+		8D60A0012C19E10000ACC61C /* MainMenuNavigation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainMenuNavigation.swift; sourceTree = "<group>"; };
+		8D60A0032C19E20000ACC61C /* DownloadProgress.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadProgress.swift; sourceTree = "<group>"; };
+		8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Regular.ttf"; sourceTree = "<group>"; };
+		8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Bold.ttf"; sourceTree = "<group>"; };
+		8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lora-Variable.ttf"; sourceTree = "<group>"; };
+		8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Philosopher.txt"; sourceTree = "<group>"; };
+		8D60A0152C19E30000ACC61C /* OFL-Lora.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Lora.txt"; sourceTree = "<group>"; };
+		8D60A0182C19E30000ACC61C /* BrandFont.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrandFont.swift; sourceTree = "<group>"; };
+		8D60A0192C19E30000ACC61C /* BrandTypography.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrandTypography.swift; sourceTree = "<group>"; };
 		8D8D8A712C05A23400ACC61C /* CloudMaster Swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CloudMaster Swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8D8D8A812C05A23600ACC61C /* CloudMasterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CloudMasterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8D8D8A852C05A23600ACC61C /* CloudMasterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudMasterTests.swift; sourceTree = "<group>"; };
@@ -105,16 +114,7 @@
 		8D8D8AC52C05A27800ACC61C /* CloudMaster.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CloudMaster.swift; sourceTree = "<group>"; };
 		8D8D8AC62C05A27800ACC61C /* Courses.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Courses.swift; sourceTree = "<group>"; };
 		8D8D8AC82C05A27800ACC61C /* DownloadUtility.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadUtility.swift; sourceTree = "<group>"; };
-		8D60A0032C19E20000ACC61C /* DownloadProgress.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadProgress.swift; sourceTree = "<group>"; };
 		8D8D8AC92C05A27800ACC61C /* FavoriteStorage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FavoriteStorage.swift; sourceTree = "<group>"; };
-		8D60A0012C19E10000ACC61C /* MainMenuNavigation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainMenuNavigation.swift; sourceTree = "<group>"; };
-		8D60A0182C19E30000ACC61C /* BrandFont.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrandFont.swift; sourceTree = "<group>"; };
-		8D60A0192C19E30000ACC61C /* BrandTypography.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrandTypography.swift; sourceTree = "<group>"; };
-		8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Regular.ttf"; sourceTree = "<group>"; };
-		8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Bold.ttf"; sourceTree = "<group>"; };
-		8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lora-Variable.ttf"; sourceTree = "<group>"; };
-		8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Philosopher.txt"; sourceTree = "<group>"; };
-		8D60A0152C19E30000ACC61C /* OFL-Lora.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Lora.txt"; sourceTree = "<group>"; };
 		8D8D8ACA2C05A27800ACC61C /* QuestionLoader.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuestionLoader.swift; sourceTree = "<group>"; };
 		8D8D8ACC2C05A27800ACC61C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		8D8D8AE62C05A2FD00ACC61C /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
@@ -171,6 +171,18 @@
 				8D26A3192C0EA9A400E9B015 /* Components */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		8D60A0102C19E30000ACC61C /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */,
+				8D60A0152C19E30000ACC61C /* OFL-Lora.txt */,
+				8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */,
+				8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */,
+				8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */,
+			);
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 		8D8D8A682C05A23400ACC61C = {
@@ -408,18 +420,6 @@
 				8D8D8ACA2C05A27800ACC61C /* QuestionLoader.swift */,
 			);
 			path = Utilities;
-			sourceTree = "<group>";
-		};
-		8D60A0102C19E30000ACC61C /* Fonts */ = {
-			isa = PBXGroup;
-			children = (
-				8D60A0132C19E30000ACC61C /* Lora-Variable.ttf */,
-				8D60A0152C19E30000ACC61C /* OFL-Lora.txt */,
-				8D60A0142C19E30000ACC61C /* OFL-Philosopher.txt */,
-				8D60A0122C19E30000ACC61C /* Philosopher-Bold.ttf */,
-				8D60A0112C19E30000ACC61C /* Philosopher-Regular.ttf */,
-			);
-			path = Fonts;
 			sourceTree = "<group>";
 		};
 		8D8D8ACD2C05A27800ACC61C /* Preview Content */ = {
@@ -805,7 +805,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"CloudMaster/Preview Content\"";
 				DEVELOPMENT_TEAM = 9D3QHQ7CMS;
 				ENABLE_APP_SANDBOX = YES;
@@ -814,17 +814,13 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "CloudMaster Swift";
-				INFOPLIST_KEY_UIAppFonts = (
-					"Lora-Variable.ttf",
-					"Philosopher-Bold.ttf",
-					"Philosopher-Regular.ttf",
-				);
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIAppFonts = "Lora-Variable.ttf Philosopher-Bold.ttf Philosopher-Regular.ttf";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -855,7 +851,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"CloudMaster/Preview Content\"";
 				DEVELOPMENT_TEAM = 9D3QHQ7CMS;
 				ENABLE_APP_SANDBOX = YES;
@@ -864,17 +860,13 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "CloudMaster Swift";
-				INFOPLIST_KEY_UIAppFonts = (
-					"Lora-Variable.ttf",
-					"Philosopher-Bold.ttf",
-					"Philosopher-Regular.ttf",
-				);
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIAppFonts = "Lora-Variable.ttf Philosopher-Bold.ttf Philosopher-Regular.ttf";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
