@@ -1,0 +1,9 @@
+{
+  "id" : "c9810917-ef66-437d-bb98-5045a4799577",
+  "targets" : [
+    {
+      "id" : "c9ebd75e-477b-48d9-aabd-8e53009d9811",
+      "name" : "CloudMaster"
+    }
+  ]
+}
